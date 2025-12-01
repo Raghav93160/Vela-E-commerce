@@ -1,0 +1,20 @@
+ /* Hide scrollbar for category tabs */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Ensure proper bottom spacing for mobile menu */
+body {
+  padding-bottom: 60px; /* Adjust based on your mobile menu height */
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+}
